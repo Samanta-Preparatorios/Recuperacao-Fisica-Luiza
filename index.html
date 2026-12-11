@@ -14,8 +14,8 @@
 @media(max-width:360px){.brand-text{display:none}.hero h1{font-size:2.15rem}.stat-grid{gap:7px}.bar-row{grid-template-columns:88px 1fr 30px}}
 
 /* Laboratório visual interativo */
-.lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
-.lab-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:19px;padding:17px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch}
+.lab-card:last-child{grid-column:1/-1}.lab-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:19px;padding:17px;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .lab-card-head h3{font-size:1.12rem;margin:5px 0 6px;line-height:1.25}.lab-card-head p{font-size:.82rem;color:var(--muted);margin:0 0 12px;line-height:1.5}
 .lab-index{font-size:.68rem;font-weight:900;letter-spacing:.12em;color:#a65b13}.blue-label{color:#286983}.purple-label{color:#66518b}
 .lab-visual{background:linear-gradient(180deg,#fff,#fbf7f0);border:1px solid #eee4d8;border-radius:15px;padding:10px;margin:2px 0 13px;min-width:0}
@@ -25,15 +25,113 @@
 .lab-readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:1px 0 10px}.lab-readout>div{background:#f6f4f0;border:1px solid #ece6dd;border-radius:11px;padding:8px 6px;min-width:0}.lab-readout small{display:block;color:#6c665f;font-size:.62rem;line-height:1.25;min-height:28px}.lab-readout strong{display:block;font-size:.76rem;line-height:1.25;overflow-wrap:anywhere}
 .lab-explain,.heat-status{font-size:.78rem;line-height:1.5;background:#fff7ed;border-left:3px solid var(--orange);border-radius:0 9px 9px 0;padding:10px 11px;margin:9px 0;color:#514235}.lab-formula{display:inline-flex;align-self:flex-start;background:#fff0dd;color:#75410f;border:1px solid #f6d1a8;border-radius:9px;padding:7px 11px;font-family:Georgia,serif;font-weight:700;margin:3px 0 7px}.lab-card .caption{font-size:.68rem;line-height:1.45;margin-top:auto;padding-top:10px}
 .pressure-meter{border:1px solid #e5edf0;background:#f7fcfe;border-radius:12px;padding:10px;margin:2px 0 10px}.pressure-meter-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.76rem}.pressure-meter-head strong{color:#225f7d;font-size:.9rem}.pressure-track{height:9px;border-radius:20px;background:#dcecf2;overflow:hidden;margin:8px 0 5px}.pressure-track span{height:100%;display:block;background:linear-gradient(90deg,#8ac7df,#246d91);border-radius:20px;transition:width .35s}.pressure-meter small{font-size:.65rem;color:#63717a}
-.hydraulic-mini{background:#f7f8f8;border:1px solid #e4e8e8;border-radius:13px;padding:10px;margin-top:5px}.hydraulic-title{display:flex;justify-content:space-between;gap:8px;align-items:center}.hydraulic-title strong{font-size:.76rem}.hydraulic-title span{font-size:.63rem;color:#737373}.hydraulic-mini svg{width:100%;max-height:145px}.piston-piece{transition:transform .65s cubic-bezier(.2,.8,.2,1)}.hydraulic-mini.is-pressed #smallPiston{transform:translateY(15px)}.hydraulic-mini.is-pressed #largePiston{transform:translateY(-14px)}.hydraulic-btn{width:100%;padding:9px 10px;font-size:.75rem;margin-top:3px}.hydraulic-status{font-size:.7rem;color:#606060;margin:7px 2px 0;line-height:1.4}
+.hydraulic-mini{background:#f7fbfc;border:1px solid #dce9ed;border-radius:15px;padding:22px 24px;margin-top:16px}.hydraulic-mini svg{width:100%;max-height:none}.piston-piece{transition:transform .65s cubic-bezier(.2,.8,.2,1)}.hydraulic-mini.is-pressed #smallPiston{transform:translateY(15px)}.hydraulic-mini.is-pressed #largePiston{transform:translateY(-14px)}.hydraulic-btn{width:100%;padding:9px 10px;font-size:.75rem;margin-top:3px}.hydraulic-status{font-size:.7rem;color:#606060;margin:7px 2px 0;line-height:1.4}
 .thermal-demo{display:grid;grid-template-columns:1fr 62px 1fr;gap:5px;align-items:center;min-height:176px}.thermal-body{min-width:0;min-height:132px;border-radius:13px;padding:10px 7px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;position:relative;overflow:hidden;transition:background .5s}.hot-body{background:#fff0df;border:1px solid #f2c28d}.cold-body{background:#e9f5fb;border:1px solid #b4d9e9}.thermal-tag{font-size:.62rem;line-height:1.25;text-align:center;font-weight:700;color:#514a43;min-height:27px}.temperature{font-size:1.35rem;line-height:1;color:#8f4610;z-index:1}.cold-body .temperature{color:#225f7d}.particle-field{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;max-width:78px;margin-top:11px}.particle-field i{width:8px;height:8px;background:#e88a32;border-radius:50%;display:block}.cold-body .particle-field i{background:#4e9cbe}.heat-flow{display:flex;flex-direction:column;align-items:center;gap:2px;color:#6b5b4c;font-size:.58rem;font-weight:800}.heat-flow b{font-size:2.0rem;line-height:1;color:#d8791d;opacity:.35;transition:opacity .3s,transform .3s}.thermal-demo.running .heat-flow b{opacity:1;animation:flowPulse .7s ease-in-out infinite alternate}.thermal-demo.running .hot-body .particle-field i{animation:hotParticle .6s ease-in-out infinite alternate}.thermal-demo.running .cold-body .particle-field i{animation:coldParticle 1.2s ease-in-out infinite alternate}.thermal-demo.balanced .thermal-body{background:#f0edf8;border-color:#c6b9df}.thermal-demo.balanced .temperature{color:#55437d}.thermal-demo.balanced .particle-field i{background:#8670ad;animation:none}.thermal-demo.balanced .heat-flow b{opacity:.25;animation:none}
 @keyframes flowPulse{from{transform:translateX(-3px);opacity:.55}to{transform:translateX(4px);opacity:1}}@keyframes hotParticle{from{transform:translateY(2px) scale(.85)}to{transform:translateY(-5px) scale(1.15)}}@keyframes coldParticle{from{transform:translateY(0)}to{transform:translateY(-2px)}}
 .heat-caption{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;font-size:.64rem;color:#666;margin-top:8px}.hot-key,.cold-key{width:8px;height:8px;border-radius:50%;display:inline-block}.hot-key{background:#e88a32}.cold-key{background:#4e9cbe}
+.thermal-equality{display:flex;align-items:center;gap:10px;padding:11px 12px;margin:10px 0 2px;border:1px solid #b9d9c7;background:#eff9f2;border-radius:12px;color:#215b39;animation:thermalConfirm .45s ease-out both}
+.thermal-equality[hidden]{display:none}
+.thermal-equality-icon{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#23864e;color:#fff;font-size:1.05rem;font-weight:900}
+.thermal-equality div{display:grid;gap:2px;min-width:0}
+.thermal-equality strong{font-size:.72rem;letter-spacing:.035em;color:#17683b}
+.thermal-equality span{font-size:.94rem;font-weight:900;color:#164d30;font-variant-numeric:tabular-nums}
+.thermal-equality small{font-size:.68rem;line-height:1.4;color:#426b51}
+@keyframes thermalConfirm{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+
 html{scroll-padding-top:112px}
 @media(max-width:800px){html{scroll-padding-top:132px}}
 @media(max-width:900px){.lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-card:last-child{grid-column:1/-1}.lab-card:last-child .thermal-demo{max-width:420px;margin:auto;width:100%}}
 @media(max-width:560px){.lab-grid{grid-template-columns:1fr}.lab-card:last-child{grid-column:auto}.lab-card{padding:15px}.lab-readout small{font-size:.65rem}.lab-readout strong{font-size:.8rem}.thermal-demo{max-width:380px;margin:auto}}
 @media(prefers-reduced-motion:reduce){.cart-piece,.piston-piece,.pressure-track span,.thermal-body,.heat-flow b{transition:none!important}.thermal-demo.running .particle-field i,.thermal-demo.running .heat-flow b{animation:none!important}}
+
+
+/* Atualização: laboratório com controles independentes e leitura explícita das fórmulas */
+.lab-subtitle{font-size:.74rem;color:#625b53;margin:0 0 10px;line-height:1.45}
+.cart-control-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:10px 0}
+.cart-control-group{background:#fbfaf7;border:1px solid #e7e1d8;border-radius:13px;padding:11px;min-width:0}
+.cart-control-group h4{margin:0 0 8px;font-size:.84rem}
+.cart-control-group.a h4{color:#a65b13}.cart-control-group.b h4{color:#286983}
+.cart-control-group .lab-control{margin:6px 0 9px}
+.lab-control select{width:100%;padding:9px 10px;border:1px solid #d9d1c7;border-radius:9px;background:#fff;color:#242424;font-size:.8rem}
+.cart-convention{font-size:.72rem;color:#555;background:#f5f7f8;padding:8px 10px;border-radius:9px;margin:7px 0 10px}
+.cart-status-pill{display:inline-flex;align-items:center;border-radius:99px;padding:4px 8px;background:#eef5f7;color:#275c71;font-size:.68rem;font-weight:800;margin:0 0 7px}
+.cart-visual svg{max-height:205px}
+.cart-piece{transition:opacity .25s,transform 1s cubic-bezier(.2,.8,.2,1)}
+.cart-piece.is-hidden{opacity:0;visibility:hidden}
+.cart-car-body{stroke-width:2}
+.cart-before.shaking{animation:cartShake .24s linear 3}
+@keyframes cartShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.cart-impact{opacity:0;transition:opacity .2s}
+.cart-impact.show{opacity:1;animation:impactPulse .55s ease-in-out 2}
+@keyframes impactPulse{0%,100%{opacity:.25;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
+.cart-final-arrow{opacity:0;transition:opacity .25s}
+.cart-final-arrow.show{opacity:1}
+.cart-equation{background:#fff7ed;border:1px solid #f4d3b0;border-radius:12px;padding:10px 12px;margin:10px 0;color:#684019;font-size:.78rem;line-height:1.55}
+.cart-equation strong{color:#8e4b0c}
+.cart-readout{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cart-readout small{min-height:34px}
+.hydraulic-lab-card{grid-column:1/-1}
+.hydraulic-lab-card .hydraulic-svg{max-height:none}
+.hydraulic-mini{background:#f7fbfc;border:1px solid #dce9ed;border-radius:15px;padding:22px 24px;margin-top:16px}
+.hydraulic-force-labels{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:18px auto 14px}
+.hydraulic-force-label{min-width:0;border-radius:13px;padding:13px 16px;display:grid;gap:3px;border:2px solid}
+.hydraulic-pressure-callout{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:12px;background:#edf7fb;border:1px solid #b8d7e4;border-left:5px solid #277da1;border-radius:12px;padding:12px 15px;margin:8px auto 13px;max-width:760px}
+.hydraulic-pressure-callout span{font-size:.72rem;font-weight:900;color:#22566e;letter-spacing:.045em}
+.hydraulic-pressure-callout strong{font-size:1.25rem;white-space:nowrap;color:#174e69}
+.hydraulic-pressure-callout small{font-size:.78rem;line-height:1.4;color:#355f70}
+@media(max-width:560px){.hydraulic-pressure-callout{grid-template-columns:auto auto;gap:5px 10px;padding:11px}.hydraulic-pressure-callout small{grid-column:1/-1}}
+.hydraulic-force-label span{font-size:.72rem;font-weight:900;letter-spacing:.08em}
+.hydraulic-force-label strong{font-size:1.15rem;line-height:1.35;font-weight:900;font-variant-numeric:tabular-nums}
+.hydraulic-force-label small{font-size:.78rem;line-height:1.4}
+.input-force{background:#fff4ef;border-color:#edb09f;color:#813b2a}
+.output-force{background:#eff9f3;border-color:#a9d5ba;color:#17633f}
+.hydraulic-title{display:block;margin-bottom:8px}
+.hydraulic-title strong{display:block;font-size:1rem;color:#214f62}
+.hydraulic-title span{font-size:.78rem;color:#596b72}
+.hydraulic-svg{width:100%;height:auto;display:block;max-height:none;background:linear-gradient(180deg,#fff,#f0f8fb);border-radius:13px;margin:14px auto 12px;border:1px solid #e0edf1;padding:10px}
+.hydraulic-piston{transition:transform .9s cubic-bezier(.2,.75,.25,1)}
+.hydro-demo.pressing #hydSmallPiston{transform:translateY(44px)}
+.hydro-demo.lifting #hydLargePiston{transform:translateY(-18px)}
+.hydro-demo.pressing .liquid-flow,.hydro-demo.lifting .liquid-flow{animation:liquidPulse .65s ease-in-out infinite alternate}
+@media(max-width:560px){
+ .hydraulic-mini{padding:15px 12px}
+ .hydraulic-force-labels{grid-template-columns:1fr;gap:9px;margin:12px auto}
+ .hydraulic-force-label{padding:11px 13px}
+ .hydraulic-force-label strong{font-size:1.08rem}
+ .hydraulic-svg{padding:5px;margin:10px auto}
+}
+.hydraulic-title{display:block;margin-bottom:4px}
+.hydraulic-title strong{display:block;font-size:.88rem;color:#214f62}
+.hydraulic-title span{font-size:.7rem;color:#596b72}
+.hydraulic-svg{width:100%;height:auto;display:block;max-height:none;background:linear-gradient(180deg,#fff,#f0f8fb);border-radius:11px;margin:9px 0;border:1px solid #e0edf1}
+.hydraulic-piston{transition:transform .9s cubic-bezier(.2,.75,.25,1)}
+.hydro-demo.pressing #hydSmallPiston{transform:translateY(44px)}
+.hydro-demo.lifting #hydLargePiston{transform:translateY(-18px)}
+.hydro-demo.pressing .liquid-flow,.hydro-demo.lifting .liquid-flow{animation:liquidPulse .65s ease-in-out infinite alternate}
+@keyframes liquidPulse{from{opacity:.25;stroke-width:2}to{opacity:1;stroke-width:4}}
+.hydraulic-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.hydraulic-controls .lab-control{background:#fff;border:1px solid #e5edf0;border-radius:10px;padding:8px 9px;margin:0}
+.hydraulic-controls .lab-control label{font-size:.72rem}
+.hydraulic-readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0}
+.hydraulic-readout>div{background:white;border:1px solid #e1eaed;border-radius:10px;padding:9px;min-width:0}
+.hydraulic-readout small{display:block;color:#60717a;font-size:.66rem;line-height:1.3}
+.hydraulic-readout strong{display:block;color:#174d63;font-size:.88rem;margin-top:3px;overflow-wrap:anywhere}
+.hydraulic-steps{display:grid;gap:6px;margin:10px 0}
+.hydraulic-step{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #e6eef0;border-radius:9px;padding:8px;font-size:.72rem;line-height:1.4;color:#4c5960}
+.hydraulic-step b{width:20px;height:20px;flex:none;border-radius:50%;display:grid;place-items:center;background:#dceef4;color:#215c73;font-size:.68rem}
+.hydraulic-status{font-size:.74rem;color:#40535c;margin:8px 1px 0;line-height:1.5;background:#edf6f9;border-left:3px solid #3984a1;padding:9px 10px;border-radius:0 9px 9px 0}
+.preset-buttons{display:flex;flex-wrap:wrap;gap:7px;margin:7px 0 10px}.preset-buttons .btn{font-size:.72rem;padding:8px 10px}.formula-guide{background:#f7f8f8;border:1px solid #e2e7e7;border-radius:12px;padding:11px 13px;margin:10px 0;font-size:.82rem}
+.formula-guide strong{color:#8e4b0c}
+.formula-guide ul{margin:6px 0 0;padding-left:18px}
+.formula-guide li{margin:3px 0}
+.formula-units{font-size:.77rem;color:#555;margin:7px 0 0}
+@media(max-width:560px){
+ .cart-control-grid,.hydraulic-controls{grid-template-columns:1fr}
+ .cart-readout{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hydraulic-readout{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hydraulic-lab-card{grid-column:auto}
+ .cart-visual svg{min-height:145px}
+}
 
 </style>
 </head>
@@ -89,46 +187,71 @@ html{scroll-padding-top:112px}
  <div class="section-head"><div><div class="section-kicker">Aprenda observando</div><h2>Laboratório visual interativo</h2><p>Experimente os controles e observe como as grandezas físicas se relacionam. Cada esquema permite visualizar um conceito antes de resolver os exercícios.</p></div></div>
  <div class="lab-grid">
   <article class="lab-card">
-   <div class="lab-card-head"><span class="lab-index">01 · MOVIMENTO</span><h3>Colisão entre carrinhos</h3><p>Observe a quantidade de movimento antes e depois de uma colisão em que os carrinhos permanecem unidos.</p></div>
+   <div class="lab-card-head"><span class="lab-index">01 · MOVIMENTO</span><h3>Laboratório de colisões: dois carrinhos</h3><p>Altere a massa, a rapidez e o sentido de cada carrinho. Observe a quantidade de movimento de cada um e o resultado quando eles colidem e ficam unidos.</p></div>
    <div class="lab-visual cart-visual">
-    <svg viewBox="0 0 520 160" role="img" aria-label="Animação de dois carrinhos: o carrinho A se desloca até o carrinho B e, após a colisão, os dois seguem juntos">
-     <defs><marker id="cartArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#287da0"/></marker></defs>
-     <path d="M14 125 H506" stroke="#525252" stroke-width="4" stroke-linecap="round"/>
-     <path d="M22 132 H498" stroke="#d7d0c7" stroke-width="2" stroke-dasharray="12 9"/>
-     <path d="M23 35 H110" stroke="#287da0" stroke-width="3" marker-end="url(#cartArrow)"/>
-     <text x="25" y="23" fill="#287da0" font-size="13" font-weight="700">sentido do movimento</text>
-     <g id="cartA" class="cart-piece" transform="translate(18 0)">
-      <rect x="0" y="66" width="74" height="46" rx="9" fill="#f28a24" stroke="#9b5416" stroke-width="2"/>
-      <rect x="12" y="55" width="48" height="15" rx="5" fill="#ffc078" stroke="#9b5416" stroke-width="1.5"/>
-      <circle cx="17" cy="117" r="9" fill="#242424"/><circle cx="58" cy="117" r="9" fill="#242424"/>
-      <text x="37" y="94" fill="#20150b" text-anchor="middle" font-size="18" font-weight="900">A</text>
+    <svg viewBox="0 0 520 185" role="img" aria-label="Dois carrinhos com setas que representam velocidade e sentido; após a colisão, os carrinhos aparecem unidos e seguem conforme a velocidade final calculada">
+     <defs>
+      <marker id="cartVectorArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#287da0"/></marker>
+      <marker id="cartResultArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#16865d"/></marker>
+     </defs>
+     <text x="18" y="18" font-size="11" font-weight="bold" fill="#5e5a54">ANTES DA COLISÃO</text>
+     <path d="M14 145 H506" stroke="#525252" stroke-width="4" stroke-linecap="round"/><path d="M22 152 H498" stroke="#d7d0c7" stroke-width="2" stroke-dasharray="12 9"/>
+     <g id="cartBefore">
+      <g id="cartA" class="cart-piece" transform="translate(93 0)">
+       <rect x="0" y="80" width="70" height="43" rx="8" fill="#f28a24" stroke="#9b5416" class="cart-car-body"/><rect x="11" y="69" width="48" height="14" rx="5" fill="#ffc078" stroke="#9b5416"/>
+       <circle cx="16" cy="128" r="8" fill="#242424"/><circle cx="55" cy="128" r="8" fill="#242424"/><text x="35" y="108" fill="#20150b" text-anchor="middle" font-size="17" font-weight="900">A</text>
+      </g>
+      <g id="cartB" class="cart-piece" transform="translate(355 0)">
+       <rect x="0" y="80" width="70" height="43" rx="8" fill="#6da8c7" stroke="#285b73" class="cart-car-body"/><rect x="11" y="69" width="48" height="14" rx="5" fill="#b8dced" stroke="#285b73"/>
+       <circle cx="16" cy="128" r="8" fill="#242424"/><circle cx="55" cy="128" r="8" fill="#242424"/><text x="35" y="108" fill="#143b4c" text-anchor="middle" font-size="17" font-weight="900">B</text>
+      </g>
+      <line id="cartArrowALine" x1="128" y1="48" x2="190" y2="48" stroke="#287da0" stroke-width="3.2" marker-end="url(#cartVectorArrow)"/>
+      <line id="cartArrowBLine" x1="390" y1="48" x2="452" y2="48" stroke="#287da0" stroke-width="3.2" marker-end="url(#cartVectorArrow)"/>
+      <text id="cartSpeedLabelA" x="128" y="37" text-anchor="middle" font-size="11" fill="#225d78">vA = +4 m/s</text>
+      <text id="cartSpeedLabelB" x="390" y="37" text-anchor="middle" font-size="11" fill="#225d78">vB = 0 m/s</text>
+      <g id="cartImpact" class="cart-impact"><circle cx="260" cy="101" r="29" fill="#ffe0a8" stroke="#e28b27" stroke-width="3"/><path d="M260 77 L265 94 L282 89 L270 103 L282 116 L264 111 L260 128 L255 111 L238 116 L250 102 L238 89 L256 94Z" fill="#f28a24"/><text x="260" y="162" text-anchor="middle" fill="#89500f" font-size="10" font-weight="bold">IMPACTO</text></g>
      </g>
-     <g id="cartB" class="cart-piece" transform="translate(190 0)">
-      <rect x="0" y="66" width="74" height="46" rx="9" fill="#6da8c7" stroke="#285b73" stroke-width="2"/>
-      <rect x="12" y="55" width="48" height="15" rx="5" fill="#b8dced" stroke="#285b73" stroke-width="1.5"/>
-      <circle cx="17" cy="117" r="9" fill="#242424"/><circle cx="58" cy="117" r="9" fill="#242424"/>
-      <text x="37" y="94" fill="#143b4c" text-anchor="middle" font-size="18" font-weight="900">B</text>
-     </g>
-     <g id="joinedCarts" class="cart-piece is-hidden" transform="translate(112 0)">
-      <rect x="0" y="66" width="74" height="46" rx="9" fill="#f28a24" stroke="#9b5416" stroke-width="2"/>
-      <rect x="12" y="55" width="48" height="15" rx="5" fill="#ffc078" stroke="#9b5416" stroke-width="1.5"/>
-      <circle cx="17" cy="117" r="9" fill="#242424"/><circle cx="58" cy="117" r="9" fill="#242424"/>
-      <text x="37" y="94" fill="#20150b" text-anchor="middle" font-size="18" font-weight="900">A</text>
-      <rect x="78" y="66" width="74" height="46" rx="9" fill="#6da8c7" stroke="#285b73" stroke-width="2"/>
-      <rect x="90" y="55" width="48" height="15" rx="5" fill="#b8dced" stroke="#285b73" stroke-width="1.5"/>
-      <circle cx="95" cy="117" r="9" fill="#242424"/><circle cx="136" cy="117" r="9" fill="#242424"/>
-      <text x="115" y="94" fill="#143b4c" text-anchor="middle" font-size="18" font-weight="900">B</text>
-      <path d="M70 83 H82" stroke="#222" stroke-width="5"/>
+     <g id="joinedCarts" class="cart-piece is-hidden" transform="translate(190 0)">
+      <text x="72" y="18" text-anchor="middle" font-size="11" font-weight="bold" fill="#16865d">DEPOIS: CARRINHOS UNIDOS</text>
+      <rect x="0" y="80" width="70" height="43" rx="8" fill="#f28a24" stroke="#9b5416" stroke-width="2"/><rect x="70" y="80" width="70" height="43" rx="8" fill="#6da8c7" stroke="#285b73" stroke-width="2"/>
+      <circle cx="16" cy="128" r="8" fill="#242424"/><circle cx="55" cy="128" r="8" fill="#242424"/><circle cx="86" cy="128" r="8" fill="#242424"/><circle cx="125" cy="128" r="8" fill="#242424"/>
+      <text x="35" y="108" fill="#20150b" text-anchor="middle" font-size="17" font-weight="900">A</text><text x="105" y="108" fill="#143b4c" text-anchor="middle" font-size="17" font-weight="900">B</text>
+      <line id="cartFinalArrowLine" x1="145" y1="55" x2="205" y2="55" stroke="#16865d" stroke-width="3.5" marker-end="url(#cartResultArrow)" class="cart-final-arrow"/>
+      <text id="cartFinalLabel" x="145" y="42" text-anchor="middle" font-size="11" fill="#176b49">v final</text>
      </g>
     </svg>
-    <div class="visual-legend"><span><i class="legend-dot orange-dot"></i>Carrinho A</span><span><i class="legend-dot blue-dot"></i>Carrinho B</span><span>Trilho horizontal</span></div>
+    <div class="visual-legend"><span><i class="legend-dot orange-dot"></i>Carrinho A</span><span><i class="legend-dot blue-dot"></i>Carrinho B</span><span>Setas: velocidade e sentido</span></div>
    </div>
-   <div class="lab-control"><label for="cartMass">Massa do carrinho A: <strong id="cartMassValue">1 kg</strong></label><input id="cartMass" type="range" min="1" max="4" step="1" value="1"><div class="range-ends"><span>1 kg</span><span>4 kg</span></div></div>
-   <div class="lab-buttons"><button class="btn" id="runCart" type="button">▶ Simular colisão</button><button class="btn ghost" id="resetCart" type="button">Reiniciar</button></div>
-   <div class="lab-readout" aria-live="polite"><div><small>Quantidade inicial</small><strong id="cartBefore">4 kg·m/s</strong></div><div><small>Velocidade após o choque</small><strong id="cartVelocity">1,33 m/s</strong></div><div><small>Quantidade final</small><strong id="cartAfter">4 kg·m/s</strong></div></div>
-   <p class="lab-explain" id="cartStatus" aria-live="polite">O carrinho A parte a 4 m/s; o carrinho B está em repouso. Ajuste a massa e inicie a simulação.</p>
-   <div class="lab-formula">Q<sub>antes</sub> = Q<sub>depois</sub></div>
-   <p class="caption">Modelo didático: carrinho B com 2 kg, colisão com os carrinhos unidos e sistema sem força externa resultante.</p>
+   <div class="cart-convention"><strong>Convenção de sinais:</strong> direita = velocidade positiva (+); esquerda = velocidade negativa (−); parado = 0 m/s. As setas mostram o sentido escolhido.</div>
+   <div class="cart-control-grid">
+    <div class="cart-control-group a">
+     <h4>Carrinho A · laranja</h4>
+     <div class="lab-control"><label for="cartMassA">Massa (mA): <strong id="cartMassAValue">2 kg</strong></label><input id="cartMassA" type="range" min="1" max="5" step="0.5" value="2"><div class="range-ends"><span>1 kg</span><span>5 kg</span></div></div>
+     <div class="lab-control"><label for="cartSpeedA">Rapidez: <strong id="cartSpeedAValue">4 m/s</strong></label><input id="cartSpeedA" type="range" min="0" max="6" step="0.5" value="4"><div class="range-ends"><span>0 m/s</span><span>6 m/s</span></div></div>
+     <div class="lab-control"><label for="cartDirectionA">Sentido inicial</label><select id="cartDirectionA"><option value="1" selected>Direita (+)</option><option value="-1">Esquerda (−)</option></select></div>
+    </div>
+    <div class="cart-control-group b">
+     <h4>Carrinho B · azul</h4>
+     <div class="lab-control"><label for="cartMassB">Massa (mB): <strong id="cartMassBValue">2 kg</strong></label><input id="cartMassB" type="range" min="1" max="5" step="0.5" value="2"><div class="range-ends"><span>1 kg</span><span>5 kg</span></div></div>
+     <div class="lab-control"><label for="cartSpeedB">Rapidez: <strong id="cartSpeedBValue">0 m/s</strong></label><input id="cartSpeedB" type="range" min="0" max="6" step="0.5" value="0"><div class="range-ends"><span>0 m/s</span><span>6 m/s</span></div></div>
+     <div class="lab-control"><label for="cartDirectionB">Sentido inicial</label><select id="cartDirectionB"><option value="1" selected>Direita (+)</option><option value="-1">Esquerda (−)</option></select></div>
+    </div>
+   </div>
+   <div class="lab-subtitle"><strong>Exemplos rápidos para comparar:</strong></div>
+   <div class="preset-buttons"><button class="btn ghost" type="button" data-cart-preset="headon">Frente a frente</button><button class="btn ghost" type="button" data-cart-preset="same">Mesmo sentido</button><button class="btn ghost" type="button" data-cart-preset="catch">B alcança A</button></div>
+   <div class="lab-buttons"><button class="btn" id="runCart" type="button">▶ Simular colisão</button><button class="btn ghost" id="resetCart" type="button">Restaurar valores iniciais</button></div>
+   <div class="lab-readout cart-readout" aria-live="polite">
+    <div><small>Quantidade de movimento de A</small><strong id="cartQA">+8 kg·m/s</strong></div>
+    <div><small>Quantidade de movimento de B</small><strong id="cartQB">0 kg·m/s</strong></div>
+    <div><small>Total antes da colisão</small><strong id="cartBeforeTotal">+8 kg·m/s</strong></div>
+    <div><small>Velocidade final do conjunto</small><strong id="cartVelocity">+2 m/s</strong></div>
+   </div>
+   <p class="lab-explain" id="cartStatus" aria-live="polite">Com os valores iniciais, A aproxima-se de B. Clique em “Simular colisão” para observar os carrinhos unidos e a velocidade final.</p>
+   <div class="cart-equation"><strong>Fórmulas usadas no simulador</strong><br>Q<sub>A</sub> = m<sub>A</sub> · v<sub>A</sub> &nbsp; | &nbsp; Q<sub>B</sub> = m<sub>B</sub> · v<sub>B</sub><br>v<sub>final</sub> = (m<sub>A</sub> · v<sub>A</sub> + m<sub>B</sub> · v<sub>B</sub>) ÷ (m<sub>A</sub> + m<sub>B</sub>)</div>
+   <div class="formula-guide"><strong>Como interpretar os símbolos e as unidades?</strong>
+    <ul><li><b>mA e mB:</b> massas dos carrinhos A e B, medidas em quilogramas (kg).</li><li><b>vA e vB:</b> velocidades iniciais com sinal; metro por segundo (m/s). O sinal indica o sentido.</li><li><b>QA e QB:</b> quantidades de movimento de cada carrinho, calculadas em kg·m/s.</li><li><b>vfinal:</b> velocidade comum depois do choque, pois o modelo considera que os carrinhos ficam unidos.</li><li><b>ΣQ antes = ΣQ depois:</b> a quantidade de movimento total se conserva quando a força externa resultante sobre o sistema é nula.</li></ul>
+   </div>
+   <p class="caption">Modelo de colisão perfeitamente inelástica: os carrinhos ficam unidos. A simulação só executa a colisão quando A e B estão se aproximando no eixo horizontal (vA &gt; vB). A animação é esquemática; os valores numéricos seguem a conservação da quantidade de movimento.</p>
   </article>
 
   <article class="lab-card">
@@ -157,34 +280,122 @@ html{scroll-padding-top:112px}
    <div class="lab-control"><label for="depthRange">Profundidade: <strong id="depthValue">0,5 m</strong></label><input id="depthRange" type="range" min="0.5" max="4" step="0.5" value="0.5"><div class="range-ends"><span>Mais raso</span><span>Mais profundo</span></div></div>
    <div class="pressure-meter"><div class="pressure-meter-head"><span>Pressão hidrostática</span><strong id="pressureValue">5.000 Pa</strong></div><div class="pressure-track"><span id="pressureFill" style="width:12.5%"></span></div><small>Modelo com água (d = 1.000 kg/m³) e g = 10 m/s².</small></div>
    <div class="lab-formula">P = d · g · h</div>
-   <div class="hydraulic-mini">
-    <div class="hydraulic-title"><strong>Prensa hidráulica · Princípio de Pascal</strong><span>Toque para observar</span></div>
-    <svg id="hydraulicSvg" viewBox="0 0 350 160" role="img" aria-label="Prensa hidráulica com pistão menor que desce e pistão maior que sobe">
-     <path d="M58 58 V132 H294 V42" fill="none" stroke="#4b8ca8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-     <path d="M64 85 V127 H288 V70" fill="none" stroke="#a9dced" stroke-width="7"/>
-     <g id="smallPiston" class="piston-piece"><rect x="39" y="52" width="58" height="12" rx="3" fill="#333"/><rect x="64" y="18" width="9" height="35" fill="#888"/><path d="M68 7 V17 M62 13 L68 19 L74 13" fill="none" stroke="#e07816" stroke-width="3"/></g>
-     <g id="largePiston" class="piston-piece"><rect x="223" y="36" width="82" height="13" rx="3" fill="#333"/><rect x="260" y="2" width="9" height="35" fill="#888"/></g>
-     <path d="M110 92 H205" stroke="#287da0" stroke-width="3" stroke-dasharray="6 5"/>
-     <text x="68" y="151" text-anchor="middle" font-size="11" fill="#555">Êmbolo menor</text><text x="264" y="151" text-anchor="middle" font-size="11" fill="#555">Êmbolo maior</text>
+   <p class="lab-subtitle"><strong>P</strong> = pressão (Pa); <strong>d</strong> = densidade da água (kg/m³); <strong>g</strong> = aceleração da gravidade (m/s²); <strong>h</strong> = profundidade (m). Assim, quanto maior h, maior P.</p>
+
+  </article>
+
+  <article class="lab-card hydraulic-lab-card">
+   <div class="lab-card-head"><span class="lab-index blue-label">03 · HIDROSTÁTICA</span><h3>Prensa hidráulica: da força aplicada à força de saída</h3><p>Veja a sequência completa: o êmbolo menor é pressionado para baixo, a pressão percorre o líquido e o êmbolo maior sobe, levantando a carga. Altere as áreas e a força para comparar os resultados.</p></div>
+   <div class="hydraulic-mini" id="hydraulicMini">
+    <div class="hydraulic-title"><strong>Prensa hidráulica · veja o que acontece em cada êmbolo</strong><span>Altere os valores e execute a prensa.</span></div>
+    <div class="hydraulic-force-labels" aria-label="Forças aplicadas na prensa">
+     <div class="hydraulic-force-label input-force">
+      <span>1 · ENTRADA</span>
+      <strong id="hydF1Label">F₁ = 200 N</strong>
+      <small>Força aplicada para baixo no êmbolo menor</small>
+     </div>
+     <div class="hydraulic-force-label output-force">
+      <span>3 · SAÍDA</span>
+      <strong id="hydF2Label">F₂ = 2.000 N</strong>
+      <small>Força exercida para cima pelo êmbolo maior</small>
+     </div>
+    </div>
+    <svg id="hydraulicSvg" class="hydraulic-svg hydro-demo" viewBox="0 0 760 370" role="img" aria-label="Prensa hidráulica em funcionamento: a força F1 empurra o êmbolo menor para baixo; a pressão é transmitida pelo líquido; o êmbolo maior sobe e ergue a carga pela força F2">
+     <defs>
+      <linearGradient id="hydLiquid" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9edf8"/><stop offset="1" stop-color="#73bdd8"/></linearGradient>
+      <!-- As pontas usam unidades do próprio SVG para não ficarem gigantes. -->
+      <marker id="hydDownArrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="17" refY="9" orient="auto"><path d="M1 1 L17 9 L1 17 Z" fill="#c84f36"/></marker>
+      <marker id="hydUpArrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="17" refY="9" orient="auto"><path d="M1 1 L17 9 L1 17 Z" fill="#16865d"/></marker>
+      <marker id="hydPressureArrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#277da1"/></marker>
+     </defs>
+
+     <!-- Dois recipientes conectados pelo mesmo líquido confinado. -->
+     <rect x="62" y="110" width="190" height="198" rx="13" fill="url(#hydLiquid)" stroke="#4c8297" stroke-width="6"/>
+     <rect x="69" y="117" width="176" height="184" rx="7" fill="url(#hydLiquid)" opacity=".72"/>
+     <rect x="485" y="63" width="190" height="245" rx="13" fill="url(#hydLiquid)" stroke="#4c8297" stroke-width="6"/>
+     <rect x="492" y="70" width="176" height="231" rx="7" fill="url(#hydLiquid)" opacity=".72"/>
+
+     <!-- Canal de ligação: o mesmo líquido ocupa os dois lados da prensa. -->
+     <path d="M157 290 H580" fill="none" stroke="#4c8297" stroke-width="28" stroke-linecap="round"/>
+     <path d="M157 290 H580" fill="none" stroke="url(#hydLiquid)" stroke-width="18" stroke-linecap="round"/>
+
+     <!-- Êmbolo menor: desce quando F1 é aplicada. -->
+     <g class="hydraulic-piston" id="hydSmallPiston">
+      <rect x="72" y="102" width="170" height="19" rx="4" fill="#30383d" stroke="#172126" stroke-width="2"/>
+      <rect x="141" y="74" width="32" height="28" rx="3" fill="#87949a" stroke="#4f5b60" stroke-width="2"/>
+     </g>
+     <path d="M157 14 V94" stroke="#c84f36" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#hydDownArrow)"/>
+     <rect x="177" y="31" width="58" height="27" rx="8" fill="#fff1ed" stroke="#df9b8a" stroke-width="1.5"/>
+     <text x="206" y="49" text-anchor="middle" font-size="15" font-weight="900" fill="#9f3e2c">F₁ ↓</text>
+
+     <!-- Êmbolo maior e carga: sobem quando a pressão atua em A2. -->
+     <g class="hydraulic-piston" id="hydLargePiston">
+      <rect x="495" y="103" width="170" height="19" rx="4" fill="#30383d" stroke="#172126" stroke-width="2"/>
+      <rect x="564" y="75" width="32" height="28" rx="3" fill="#87949a" stroke="#4f5b60" stroke-width="2"/>
+      <rect x="545" y="38" width="70" height="37" rx="5" fill="#dca15d" stroke="#925d29" stroke-width="2"/>
+      <text x="580" y="61" text-anchor="middle" font-size="13" font-weight="900" fill="#55330f">CARGA</text>
+     </g>
+     <!-- Seta de saída fora do recipiente: não atravessa a carga nem o êmbolo. -->
+     <path d="M710 145 V52" stroke="#16865d" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#hydUpArrow)"/>
+     <rect x="681" y="18" width="58" height="27" rx="8" fill="#eff9f3" stroke="#9bcdb0" stroke-width="1.5"/>
+     <text x="710" y="36" text-anchor="middle" font-size="15" font-weight="900" fill="#17633f">F₂ ↑</text>
+
+     <!-- A seta azul mostra a transmissão da pressão pelo líquido entre os êmbolos. -->
+     <text x="369" y="228" text-anchor="middle" font-size="14" font-weight="900" fill="#225f7d">PRESSÃO TRANSMITIDA</text>
+     <path class="liquid-flow" d="M267 253 H472" stroke="#277da1" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#hydPressureArrow)"/>
+
+     <text x="157" y="346" text-anchor="middle" font-size="16" font-weight="900" fill="#24566c">A₁ · ÊMBOLO MENOR</text>
+     <text x="580" y="346" text-anchor="middle" font-size="16" font-weight="900" fill="#24566c">A₂ · ÊMBOLO MAIOR</text>
     </svg>
-    <button class="btn secondary hydraulic-btn" id="pressHydraulic" type="button" aria-pressed="false">Aplicar força no êmbolo menor</button>
-    <p id="pascalStatus" class="hydraulic-status" aria-live="polite">A pressão aplicada ao líquido confinado é transmitida em todas as direções.</p>
+    <div class="hydraulic-pressure-callout">
+     <span>2 · TRANSMISSÃO DA PRESSÃO</span>
+     <strong>P₁ = P₂</strong>
+     <small>O líquido confinado transmite a mesma pressão aos dois êmbolos, em todas as direções (Princípio de Pascal).</small>
+    </div>
+    <div class="visual-legend"><span><i class="legend-dot" style="background:#d45c43"></i>Força aplicada para baixo</span><span><i class="legend-dot" style="background:#16865d"></i>Força de saída para cima</span><span><i class="legend-dot" style="background:#277da1"></i>Pressão transmitida pelo líquido</span></div>
+    <div class="hydraulic-controls">
+     <div class="lab-control"><label for="hydForce">Força aplicada (F₁): <strong id="hydForceValue">200 N</strong></label><input id="hydForce" type="range" min="50" max="500" step="10" value="200"><div class="range-ends"><span>50 N</span><span>500 N</span></div></div>
+     <div class="lab-control"><label for="hydAreaSmall">Área menor (A₁): <strong id="hydAreaSmallValue">10 cm²</strong></label><input id="hydAreaSmall" type="range" min="2" max="15" step="1" value="10"><div class="range-ends"><span>2 cm²</span><span>15 cm²</span></div></div>
+     <div class="lab-control"><label for="hydAreaLarge">Área maior (A₂): <strong id="hydAreaLargeValue">100 cm²</strong></label><input id="hydAreaLarge" type="range" min="20" max="150" step="5" value="100"><div class="range-ends"><span>20 cm²</span><span>150 cm²</span></div></div>
+     <div class="lab-control"><label for="hydStroke">Descida do êmbolo menor (Δx₁): <strong id="hydStrokeValue">6 cm</strong></label><input id="hydStroke" type="range" min="1" max="10" step="1" value="6"><div class="range-ends"><span>1 cm</span><span>10 cm</span></div></div>
+    </div>
+    <div class="hydraulic-readout" aria-live="polite">
+     <div><small>Pressão no líquido (P₁ = P₂)</small><strong id="hydPressure">200.000 Pa</strong></div>
+     <div><small>Força no êmbolo maior (F₂)</small><strong id="hydForceOut">2.000 N</strong></div>
+     <div><small>Subida calculada do êmbolo maior (Δx₂)</small><strong id="hydStrokeOut">0,6 cm</strong></div>
+     <div><small>Ampliação da força (F₂ ÷ F₁)</small><strong id="hydGain">10 vezes</strong></div>
+    </div>
+    <div class="lab-buttons"><button class="btn secondary hydraulic-btn" id="pressHydraulic" type="button" aria-pressed="false">▶ Executar a prensa</button><button class="btn ghost hydraulic-btn" id="resetHydraulic" type="button">Reiniciar movimento</button></div>
+    <div class="hydraulic-steps">
+     <div class="hydraulic-step"><b>1</b><span><strong>Entrada:</strong> uma força F₁ empurra o êmbolo menor para baixo.</span></div>
+     <div class="hydraulic-step"><b>2</b><span><strong>Transmissão:</strong> o líquido confinado transmite a mesma pressão para o outro êmbolo (Princípio de Pascal).</span></div>
+     <div class="hydraulic-step"><b>3</b><span><strong>Saída:</strong> como A₂ é maior, a força F₂ pode ser maior; em contrapartida, o êmbolo maior sobe uma distância menor.</span></div>
+    </div>
+    <p id="pascalStatus" class="hydraulic-status" aria-live="polite">Ajuste a força e as áreas. Depois, execute a prensa para ver o êmbolo menor descer e o maior subir. Os números mostram o resultado calculado.</p>
+    <div class="formula-guide"><strong>Fórmulas da prensa e significado de cada símbolo</strong>
+     <ul><li><b>F₁:</b> força aplicada no êmbolo menor, em newtons (N).</li><li><b>A₁:</b> área do êmbolo menor; <b>F₂:</b> força exercida pelo êmbolo maior; <b>A₂:</b> área do êmbolo maior. As áreas podem estar em cm² se a mesma unidade for usada nos dois lados.</li><li><b>P₁ = P₂:</b> as pressões são iguais. Como pressão = força ÷ área, F₁/A₁ = F₂/A₂.</li><li><b>Δx₁ e Δx₂:</b> deslocamentos dos êmbolos, em centímetros (cm) ou metros (m), desde que as unidades sejam coerentes. Na prensa ideal, A₁·Δx₁ = A₂·Δx₂.</li><li><b>Trabalho ideal:</b> W₁ = W₂, ou F₁·Δx₁ = F₂·Δx₂. W é trabalho (joule, J); força em N e deslocamento em m. O ganho de força vem acompanhado de menor deslocamento no êmbolo maior.</li><li><b>Pa:</b> pascal, unidade de pressão; 1 Pa = 1 N/m². Para calcular pressão em Pa, converter a área de cm² para m² (1 cm² = 0,0001 m²).</li></ul>
+    </div>
+    <p class="caption">A animação amplia os deslocamentos para facilitar a visualização, portanto o desenho não está em escala. Os valores numéricos seguem as relações ideais da prensa: F₁/A₁ = F₂/A₂ e A₁·Δx₁ = A₂·Δx₂.</p>
    </div>
   </article>
 
   <article class="lab-card">
-   <div class="lab-card-head"><span class="lab-index purple-label">03 · TERMOLOGIA</span><h3>Transferência de calor</h3><p>Inicie a troca térmica e observe o sentido da transferência até o equilíbrio térmico.</p></div>
+   <div class="lab-card-head"><span class="lab-index purple-label">04 · TERMOLOGIA</span><h3>Transferência de calor</h3><p>Inicie a troca térmica e observe o sentido da transferência até o equilíbrio térmico.</p></div>
    <div class="lab-visual thermal-visual">
     <div class="thermal-demo" id="thermalDemo">
      <div class="thermal-body hot-body" id="hotBody">
-      <span class="thermal-tag">Corpo mais quente</span><strong class="temperature" id="hotTemp">80 °C</strong>
+      <span class="thermal-tag">Corpo inicialmente mais quente</span><strong class="temperature" id="hotTemp">80 °C</strong>
       <div class="particle-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
      </div>
      <div class="heat-flow" id="heatFlow"><span>CALOR</span><b>⟶</b></div>
      <div class="thermal-body cold-body" id="coldBody">
-      <span class="thermal-tag">Corpo mais frio</span><strong class="temperature" id="coldTemp">20 °C</strong>
+      <span class="thermal-tag">Corpo inicialmente mais frio</span><strong class="temperature" id="coldTemp">20 °C</strong>
       <div class="particle-field slow-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
      </div>
+    </div>
+    <div class="thermal-equality" id="thermalEquality" aria-live="polite" hidden>
+     <span class="thermal-equality-icon" aria-hidden="true">✓</span>
+     <div><strong>EQUILÍBRIO TÉRMICO ATINGIDO</strong><span id="thermalEqualityValues">T₁ = T₂ · 50 °C = 50 °C</span><small>As temperaturas se igualaram. Não há troca líquida de calor entre os corpos.</small></div>
     </div>
     <div class="heat-caption"><span class="hot-key"></span> Maior temperatura <span class="cold-key"></span> Menor temperatura</div>
    </div>
@@ -204,6 +415,7 @@ html{scroll-padding-top:112px}
    <p>A quantidade de movimento (Q) representa o movimento de um corpo e depende da massa e da velocidade. Quanto maior a massa ou a velocidade, maior será Q.</p>
    <div class="formula">Q = m · v</div>
    <div class="table-wrap"><table><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidade</th></tr></thead><tbody><tr><td>Q</td><td>Quantidade de movimento</td><td>kg·m/s</td></tr><tr><td>m</td><td>Massa</td><td>kg</td></tr><tr><td>v</td><td>Velocidade</td><td>m/s</td></tr></tbody></table></div>
+   <div class="formula-guide"><strong>Leitura da fórmula Q = m · v</strong><ul><li><b>Q:</b> quantidade de movimento do corpo; unidade kg·m/s.</li><li><b>m:</b> massa, isto é, a quantidade de matéria do corpo; unidade quilograma (kg).</li><li><b>v:</b> velocidade, que informa rapidez e sentido do movimento; unidade metro por segundo (m/s).</li><li><b>·:</b> significa multiplicação. Portanto, multiplique a massa pela velocidade.</li></ul><p class="formula-units">Exemplo de unidade: kg × (m/s) = kg·m/s. Como Q é vetorial, o sentido acompanha o sinal e a direção da velocidade.</p></div>
    <div class="visual">
     <svg viewBox="0 0 440 160" role="img" aria-label="Dois carrinhos com mesma velocidade e massas diferentes, ilustrando quantidade de movimento maior para maior massa">
      <path d="M20 126 H420" stroke="#777" stroke-width="3"/><g fill="#ef8b2b" stroke="#874b16" stroke-width="2"><rect x="45" y="72" width="95" height="42" rx="8"/><circle cx="68" cy="119" r="9" fill="#222"/><circle cx="117" cy="119" r="9" fill="#222"/><rect x="235" y="56" width="125" height="58" rx="8"/><circle cx="264" cy="119" r="9" fill="#222"/><circle cx="334" cy="119" r="9" fill="#222"/></g>
@@ -218,6 +430,7 @@ html{scroll-padding-top:112px}
    <p>O impulso (I) está relacionado à ação de uma força durante determinado intervalo de tempo. Quanto maior a força ou o tempo de aplicação, maior o impulso.</p>
    <div class="formula">I = F · Δt</div>
    <div class="table-wrap"><table><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidade</th></tr></thead><tbody><tr><td>I</td><td>Impulso</td><td>N·s</td></tr><tr><td>F</td><td>Força</td><td>N</td></tr><tr><td>Δt</td><td>Intervalo de tempo</td><td>s</td></tr></tbody></table></div>
+   <div class="formula-guide"><strong>Leitura da fórmula I = F · Δt</strong><ul><li><b>I:</b> impulso produzido pela força; unidade newton-segundo (N·s).</li><li><b>F:</b> intensidade da força resultante aplicada; unidade newton (N).</li><li><b>Δt:</b> intervalo de tempo de atuação da força (tempo final menos tempo inicial); unidade segundo (s).</li><li><b>·:</b> multiplicação. Mantendo a força constante, quanto maior o intervalo de tempo, maior o impulso.</li></ul><p class="formula-units">Unidades: N × s = N·s. O newton (N) é unidade de força (1 N = 1 kg·m/s²); por isso, N·s equivale a kg·m/s. O impulso é vetorial e tem o sentido da força resultante.</p></div>
    <div class="visual">
     <svg viewBox="0 0 440 190" role="img" aria-label="Gráfico ilustrativo de força constante em função do tempo, com retângulo representando o produto força vezes intervalo de tempo">
      <path d="M55 18 V150 H410" fill="none" stroke="#333" stroke-width="2"/><path d="M55 48 H300 V150 H55 Z" fill="#f6b66d" opacity=".55" stroke="#d87818" stroke-width="2"/><path d="M55 48 H300" stroke="#b45c0a" stroke-width="3"/><path d="M300 150 V158 M55 150 V158" stroke="#333"/><text x="26" y="25" font-size="12" fill="#333">F</text><text x="415" y="166" font-size="12" fill="#333">t</text><text x="177" y="37" font-size="12" fill="#8a4b0c">F constante</text><text x="177" y="110" font-size="13" font-weight="bold" fill="#8a4b0c">I = F · Δt</text><text x="177" y="176" font-size="11" fill="#555">Δt</text>
@@ -229,6 +442,7 @@ html{scroll-padding-top:112px}
   <h3 class="subhead">Conservação da quantidade de movimento</h3>
   <p>Em um sistema isolado, no qual a força externa resultante é nula, a quantidade de movimento total permanece constante.</p>
   <div class="two-eq"><div class="eq-box"><small>Relação geral</small><br><strong>Q<sub>antes</sub> = Q<sub>depois</sub></strong></div><div class="eq-box"><small>Para dois corpos</small><br><strong>m₁v₁ + m₂v₂ = m₁v'₁ + m₂v'₂</strong></div></div>
+  <div class="formula-guide"><strong>Como ler a expressão para dois corpos?</strong><ul><li><b>m₁ e m₂:</b> massas dos corpos 1 e 2, em quilogramas (kg).</li><li><b>v₁ e v₂:</b> velocidades antes da colisão, em metros por segundo (m/s).</li><li><b>v'₁ e v'₂:</b> velocidades depois da colisão; o apóstrofo (') indica que o valor é posterior ao choque, também em m/s.</li><li><b>Índices 1 e 2:</b> identificam qual corpo está sendo analisado; não são expoentes.</li><li><b>Q:</b> quantidade de movimento total, em kg·m/s. A igualdade vale para o sistema isolado, com força externa resultante nula.</li></ul></div>
   <div class="visual">
    <svg viewBox="0 0 760 190" role="img" aria-label="Colisão de dois carrinhos antes e depois; no esquema posterior os carrinhos aparecem unidos e seguem com velocidade comum">
     <text x="20" y="24" font-size="14" font-weight="bold" fill="#333">ANTES DA COLISÃO</text><rect x="35" y="58" width="100" height="45" rx="8" fill="#f3a04b" stroke="#8e4f18"/><circle cx="57" cy="109" r="8"/><circle cx="112" cy="109" r="8"/><rect x="245" y="58" width="100" height="45" rx="8" fill="#9cc9dd" stroke="#3d7896"/><circle cx="267" cy="109" r="8"/><circle cx="322" cy="109" r="8"/><path d="M140 80 H210 M201 71 L210 80 L201 89" fill="none" stroke="#277da1" stroke-width="4"/><text x="86" y="48" text-anchor="middle" font-size="11" fill="#555">m₁, v₁</text><text x="295" y="48" text-anchor="middle" font-size="11" fill="#555">m₂, repouso</text>
@@ -246,6 +460,7 @@ html{scroll-padding-top:112px}
    <p>Em um líquido em repouso, pontos na mesma profundidade apresentam a mesma pressão. A pressão não depende do formato do recipiente e aumenta com a profundidade.</p>
    <div class="formula">P = d · g · h</div>
    <div class="table-wrap"><table><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidade usual</th></tr></thead><tbody><tr><td>P</td><td>Pressão hidrostática</td><td>Pa</td></tr><tr><td>d</td><td>Densidade do líquido</td><td>kg/m³</td></tr><tr><td>g</td><td>Aceleração da gravidade</td><td>m/s²</td></tr><tr><td>h</td><td>Profundidade</td><td>m</td></tr></tbody></table></div>
+   <div class="formula-guide"><strong>Leitura da fórmula P = d · g · h</strong><ul><li><b>P:</b> pressão hidrostática no ponto considerado; unidade pascal (Pa).</li><li><b>d:</b> densidade do líquido (massa por volume); unidade kg/m³.</li><li><b>g:</b> aceleração da gravidade; unidade m/s². Nesta revisão, os exemplos adotam g = 10 m/s².</li><li><b>h:</b> profundidade medida a partir da superfície do líquido; unidade metro (m).</li></ul><p class="formula-units">O produto (kg/m³) × (m/s²) × m resulta em kg/(m·s²), equivalente a N/m² = Pa.</p></div>
    <div class="visual"><svg viewBox="0 0 440 220" role="img" aria-label="Recipiente com líquido e três pontos em diferentes profundidades; setas de pressão maiores nas posições mais profundas">
     <path d="M58 33 V183 Q58 194 72 194 H368 Q382 194 382 183 V33" fill="none" stroke="#444" stroke-width="5"/><path d="M61 65 H379 V183 Q379 191 366 191 H74 Q61 191 61 183 Z" fill="#bde3f1" opacity=".8"/><path d="M61 65 H379" stroke="#4e9fc0" stroke-width="3"/><g fill="#1e6f94"><circle cx="160" cy="88" r="5"/><circle cx="160" cy="130" r="5"/><circle cx="160" cy="169" r="5"/></g><g stroke="#1e6f94" stroke-width="3" fill="none"><path d="M172 88 H207 M198 81 L207 88 L198 95"/><path d="M172 130 H232 M223 123 L232 130 L223 137"/><path d="M172 169 H260 M251 162 L260 169 L251 176"/></g><g font-size="12" fill="#24566c"><text x="220" y="78">h menor</text><text x="245" y="120">h intermediária</text><text x="270" y="160">h maior</text></g><text x="220" y="211" text-anchor="middle" font-size="11" fill="#555">Maior profundidade → maior pressão</text>
    </svg><p class="caption">Representação da variação da pressão com a profundidade. Setas maiores indicam pressão maior.</p></div>
@@ -255,6 +470,7 @@ html{scroll-padding-top:112px}
    <h3 class="subhead">Empuxo</h3>
    <p>É a força vertical para cima que o fluido exerce sobre um corpo. Atua no sentido contrário ao peso e depende da densidade do líquido, da gravidade e do volume de líquido deslocado.</p>
    <div class="formula">E = d<sub>líquido</sub> · g · V</div>
+   <div class="formula-guide"><strong>Leitura da fórmula E = d<sub>líquido</sub> · g · V</strong><ul><li><b>E:</b> empuxo, força vertical para cima exercida pelo fluido; unidade newton (N).</li><li><b>d<sub>líquido</sub>:</b> densidade do líquido; unidade kg/m³.</li><li><b>g:</b> aceleração da gravidade; unidade m/s².</li><li><b>V:</b> volume de líquido deslocado pelo corpo; unidade metro cúbico (m³).</li></ul><p class="formula-units">As unidades resultam em kg·m/s², que corresponde a newton (N). Não confunda V (volume) com v (velocidade).</p></div>
    <div class="visual"><svg viewBox="0 0 440 240" role="img" aria-label="Bloco parcialmente submerso em água com empuxo vertical para cima e peso vertical para baixo">
     <path d="M22 106 H418 V210 H22 Z" fill="#c7e9f4" opacity=".8"/><path d="M22 106 H418" stroke="#4e9fc0" stroke-width="3"/><rect x="160" y="63" width="120" height="100" rx="7" fill="#e6a15d" stroke="#8e501d" stroke-width="2"/><path d="M220 62 V20 M211 29 L220 20 L229 29" stroke="#16865d" stroke-width="4" fill="none"/><path d="M220 164 V216 M211 207 L220 216 L229 207" stroke="#c44444" stroke-width="4" fill="none"/><text x="238" y="34" fill="#176b49" font-size="14" font-weight="bold">Empuxo (E)</text><text x="238" y="211" fill="#a23535" font-size="14" font-weight="bold">Peso (P)</text><text x="32" y="91" fill="#246784" font-size="12">Superfície do líquido</text>
    </svg><div class="legend"><span><i style="background:#16865d"></i>Empuxo: para cima</span><span><i style="background:#c44444"></i>Peso: para baixo</span></div></div>
@@ -275,6 +491,7 @@ html{scroll-padding-top:112px}
    <h3 class="subhead">Prensa hidráulica — Princípio de Pascal</h3>
    <p>A pressão aplicada a um líquido confinado é transmitida igualmente em todas as direções. Isso permite multiplicar a intensidade da força.</p>
    <div class="formula">F₁ / A₁ = F₂ / A₂</div>
+   <div class="formula-guide"><strong>Leitura da fórmula F₁/A₁ = F₂/A₂</strong><ul><li><b>F₁:</b> força aplicada no êmbolo menor; unidade newton (N).</li><li><b>A₁:</b> área da seção do êmbolo menor; unidade m² ou cm².</li><li><b>F₂:</b> força transmitida ao êmbolo maior; unidade newton (N).</li><li><b>A₂:</b> área da seção do êmbolo maior; unidade m² ou cm².</li><li><b>Índices 1 e 2:</b> indicam o êmbolo menor e o maior, respectivamente. A pressão é a mesma nos dois lados.</li></ul><p class="formula-units">Use a mesma unidade de área em A₁ e A₂ para comparar as razões. Para obter a pressão em Pa, use força em N e área em m²: 1 Pa = 1 N/m².</p></div>
    <div class="visual"><svg viewBox="0 0 440 220" role="img" aria-label="Prensa hidráulica com pistão menor à esquerda aplicando força e pistão maior à direita exercendo força maior">
     <path d="M55 76 V171 H385 V76" fill="#bde3f1" opacity=".75" stroke="#4e9fc0" stroke-width="3"/><path d="M55 76 H385" stroke="#4e9fc0" stroke-width="3"/><rect x="88" y="51" width="74" height="27" fill="#aaa" stroke="#555" stroke-width="2"/><rect x="278" y="20" width="83" height="58" fill="#aaa" stroke="#555" stroke-width="2"/><path d="M125 12 V48 M116 39 L125 48 L134 39" stroke="#c44444" stroke-width="4" fill="none"/><path d="M320 3 V17 M311 9 L320 17 L329 9" stroke="#16865d" stroke-width="4" fill="none"/><text x="125" y="202" text-anchor="middle" fill="#333" font-size="12">A₁ menor</text><text x="320" y="202" text-anchor="middle" fill="#333" font-size="12">A₂ maior</text><text x="125" y="29" text-anchor="middle" fill="#a23535" font-size="11">F₁</text><text x="350" y="13" fill="#176b49" font-size="11">F₂ maior</text>
    </svg><p class="caption">Esquema simplificado: o êmbolo maior tem área maior e exerce força maior.</p></div>
@@ -377,51 +594,80 @@ renderQuiz();
 // Esquemas interativos do laboratório visual
 const pt = n => new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2}).format(n);
 
-// 1. Colisão: Q total é conservada no modelo de colisão perfeitamente inelástica.
-const cartMass = document.getElementById('cartMass');
-const cartMassValue = document.getElementById('cartMassValue');
-const cartBefore = document.getElementById('cartBefore');
-const cartVelocity = document.getElementById('cartVelocity');
-const cartAfter = document.getElementById('cartAfter');
-const cartStatus = document.getElementById('cartStatus');
-const cartA = document.getElementById('cartA');
-const cartB = document.getElementById('cartB');
-const joinedCarts = document.getElementById('joinedCarts');
-const runCart = document.getElementById('runCart');
-const resetCart = document.getElementById('resetCart');
-let cartBusy = false;
-let cartTimers = [];
+// 1. Colisão: controles independentes de massa, velocidade e sentido.
+const cartIds=['cartMassA','cartMassB','cartSpeedA','cartSpeedB','cartDirectionA','cartDirectionB'];
+const cartInputs=Object.fromEntries(cartIds.map(id=>[id,document.getElementById(id)]));
+const cartBefore=document.getElementById('cartBefore'),cartA=document.getElementById('cartA'),cartB=document.getElementById('cartB');
+const joinedCarts=document.getElementById('joinedCarts'),cartImpact=document.getElementById('cartImpact');
+const runCart=document.getElementById('runCart'),resetCart=document.getElementById('resetCart'),cartStatus=document.getElementById('cartStatus');
+let cartBusy=false,cartTimers=[];
+const signedVelocity=(speed,direction)=>Number(speed)===0?0:Number(speed)*Number(direction);
+const signedText=(n,unit='')=>`${n>0?'+':''}${pt(n)}${unit?` ${unit}`:''}`;
 function clearCartTimers(){cartTimers.forEach(clearTimeout);cartTimers=[];}
+function resetCartAnimation(){
+ clearCartTimers();cartBusy=false;cartBefore.classList.remove('shaking');cartImpact.classList.remove('show');
+ cartA.classList.remove('is-hidden');cartB.classList.remove('is-hidden');joinedCarts.classList.add('is-hidden');
+ joinedCarts.setAttribute('transform','translate(190 0)');
+ const finalArrow=document.getElementById('cartFinalArrowLine');finalArrow.classList.remove('show');
+ runCart.disabled=false;runCart.textContent='▶ Simular colisão';
+}
+function setVectorLine(lineId,labelId,baseX,v,labelPrefix){
+ const line=document.getElementById(lineId),label=document.getElementById(labelId);
+ const len=Math.max(28,Math.min(72,Math.abs(v)*12));
+ line.setAttribute('x1',baseX);line.setAttribute('x2',baseX+(v===0?0:Math.sign(v)*len));
+ line.style.opacity=v===0?'0':'1';
+ label.textContent=`${labelPrefix} = ${signedText(v,'m/s')}`;
+}
 function cartMetrics(){
- const m1=Number(cartMass.value),m2=2,u1=4,u2=0;
- const q=m1*u1+m2*u2, vf=q/(m1+m2);
- cartMassValue.textContent=m1+' kg';
- cartBefore.textContent=pt(q)+' kg·m/s';
- cartVelocity.textContent=pt(vf)+' m/s';
- cartAfter.textContent=pt((m1+m2)*vf)+' kg·m/s';
- return {m1,m2,q,vf};
+ const mA=Number(cartInputs.cartMassA.value),mB=Number(cartInputs.cartMassB.value);
+ const speedA=Number(cartInputs.cartSpeedA.value),speedB=Number(cartInputs.cartSpeedB.value);
+ const vA=signedVelocity(speedA,cartInputs.cartDirectionA.value),vB=signedVelocity(speedB,cartInputs.cartDirectionB.value);
+ const qA=mA*vA,qB=mB*vB,qTotal=qA+qB,vf=qTotal/(mA+mB),approaching=vA>vB;
+ document.getElementById('cartMassAValue').textContent=pt(mA)+' kg';document.getElementById('cartMassBValue').textContent=pt(mB)+' kg';
+ document.getElementById('cartSpeedAValue').textContent=pt(speedA)+' m/s';document.getElementById('cartSpeedBValue').textContent=pt(speedB)+' m/s';
+ document.getElementById('cartQA').textContent=signedText(qA,'kg·m/s');document.getElementById('cartQB').textContent=signedText(qB,'kg·m/s');
+ document.getElementById('cartBeforeTotal').textContent=signedText(qTotal,'kg·m/s');document.getElementById('cartVelocity').textContent=signedText(vf,'m/s');
+ setVectorLine('cartArrowALine','cartSpeedLabelA',128,vA,'vA');setVectorLine('cartArrowBLine','cartSpeedLabelB',390,vB,'vB');
+ return {mA,mB,vA,vB,qA,qB,qTotal,vf,approaching};
 }
-function resetCartDemo(){
- clearCartTimers();cartBusy=false;cartA.setAttribute('transform','translate(18 0)');cartB.setAttribute('transform','translate(190 0)');
- cartA.classList.remove('is-hidden');cartB.classList.remove('is-hidden');joinedCarts.classList.add('is-hidden');joinedCarts.setAttribute('transform','translate(112 0)');
- cartMass.disabled=false;runCart.disabled=false;runCart.textContent='▶ Simular colisão';cartMetrics();
- cartStatus.textContent='O carrinho A parte a 4 m/s; o carrinho B está em repouso. Ajuste a massa e inicie a simulação.';
+function updateCart(){resetCartAnimation();const x=cartMetrics();
+ if(x.approaching){cartStatus.textContent=`Os carrinhos estão se aproximando: vA = ${signedText(x.vA,'m/s')} e vB = ${signedText(x.vB,'m/s')}. A quantidade de movimento total antes do choque é ${signedText(x.qTotal,'kg·m/s')}.`;
+ }else{cartStatus.textContent=`Com esses sentidos e velocidades, os carrinhos não se aproximam no arranjo mostrado (é necessário vA > vB). Altere a rapidez ou o sentido de um deles para produzir uma colisão.`;}
+ runCart.disabled=!x.approaching;
 }
-cartMass.addEventListener('input',()=>{if(!cartBusy)cartMetrics();});
+cartIds.forEach(id=>cartInputs[id].addEventListener('input',updateCart));
 runCart.addEventListener('click',()=>{
- if(cartBusy)return;
- const values=cartMetrics();cartBusy=true;cartMass.disabled=true;runCart.disabled=true;runCart.textContent='Colisão em andamento…';
- cartStatus.textContent='O carrinho A está se deslocando em direção ao carrinho B, que permanece inicialmente em repouso.';
- cartA.setAttribute('transform','translate(112 0)');
+ if(cartBusy)return;resetCartAnimation();const x=cartMetrics();if(!x.approaching)return;
+ cartBusy=true;runCart.disabled=true;runCart.textContent='Colisão em andamento…';
+ cartStatus.textContent=`Antes: QA = ${signedText(x.qA,'kg·m/s')} e QB = ${signedText(x.qB,'kg·m/s')}. No impacto, os carrinhos ficam unidos; a quantidade total será conservada.`;
+ cartBefore.classList.add('shaking');cartImpact.classList.add('show');
  cartTimers.push(setTimeout(()=>{
   cartA.classList.add('is-hidden');cartB.classList.add('is-hidden');joinedCarts.classList.remove('is-hidden');
-  requestAnimationFrame(()=>joinedCarts.setAttribute('transform','translate(285 0)'));
-  cartStatus.textContent=`Após o choque, os carrinhos seguem unidos a ${pt(values.vf)} m/s. A quantidade de movimento total permanece ${pt(values.q)} kg·m/s.`;
- },1120));
- cartTimers.push(setTimeout(()=>{cartBusy=false;cartMass.disabled=false;runCart.disabled=false;runCart.textContent='Simular novamente';},2700));
+  const arrow=document.getElementById('cartFinalArrowLine'),label=document.getElementById('cartFinalLabel');
+  const dir=Math.sign(x.vf),len=Math.max(32,Math.min(64,Math.abs(x.vf)*14));
+  arrow.setAttribute('x1','70');arrow.setAttribute('x2',String(70+(dir===0?0:dir*len)));arrow.style.opacity=dir===0?'0':'1';arrow.classList.add('show');
+  label.textContent=`v final = ${signedText(x.vf,'m/s')}`;label.setAttribute('x',dir<0?'40':'100');
+  const destination=dir>0?'translate(245 0)':dir<0?'translate(125 0)':'translate(190 0)';
+  requestAnimationFrame(()=>joinedCarts.setAttribute('transform',destination));
+  const qAfter=(x.mA+x.mB)*x.vf;
+  cartStatus.textContent=`Depois: os carrinhos seguem unidos com velocidade ${signedText(x.vf,'m/s')}. QA + QB = ${signedText(x.qTotal,'kg·m/s')} antes; (mA + mB)·vfinal = ${signedText(qAfter,'kg·m/s')} depois. Os totais são iguais, como prevê a conservação.`;
+ },520));
+ cartTimers.push(setTimeout(()=>{cartBusy=false;runCart.disabled=false;runCart.textContent='Simular novamente';},2250));
 });
-resetCart.addEventListener('click',resetCartDemo);
-resetCartDemo();
+resetCart.addEventListener('click',()=>{
+ cartInputs.cartMassA.value='2';cartInputs.cartMassB.value='2';cartInputs.cartSpeedA.value='4';cartInputs.cartSpeedB.value='0';
+ cartInputs.cartDirectionA.value='1';cartInputs.cartDirectionB.value='1';updateCart();
+});
+document.querySelectorAll('[data-cart-preset]').forEach(button=>button.addEventListener('click',()=>{
+ const preset=button.dataset.cartPreset;
+ const scenarios={
+  headon:{mA:2,mB:2,sA:3,sB:3,dA:1,dB:-1},
+  same:{mA:2,mB:3,sA:5,sB:2,dA:1,dB:1},
+  catch:{mA:1,mB:2,sA:2,sB:5,dA:-1,dB:-1}
+ };
+ const v=scenarios[preset];cartInputs.cartMassA.value=v.mA;cartInputs.cartMassB.value=v.mB;cartInputs.cartSpeedA.value=v.sA;cartInputs.cartSpeedB.value=v.sB;cartInputs.cartDirectionA.value=v.dA;cartInputs.cartDirectionB.value=v.dB;updateCart();
+}));
+updateCart();
 
 // 2. Pressão hidrostática: a profundidade controla a posição do mergulhador e o valor de P.
 const depthRange=document.getElementById('depthRange');
@@ -440,15 +686,54 @@ function updateDepth(){
  pressureLines.setAttribute('opacity',(0.55+h/8).toFixed(2));
 }
 depthRange.addEventListener('input',updateDepth);updateDepth();
-const hydraulicMini=document.querySelector('.hydraulic-mini');
+// 3. Prensa hidráulica: demonstração quantitativa e animação em etapas.
+const hydraulicMini=document.getElementById('hydraulicSvg');
 const pressHydraulic=document.getElementById('pressHydraulic');
+const resetHydraulic=document.getElementById('resetHydraulic');
 const pascalStatus=document.getElementById('pascalStatus');
+const hydInputs=['hydForce','hydAreaSmall','hydAreaLarge','hydStroke'].map(id=>document.getElementById(id));
+let hydraulicTimers=[],hydraulicRunning=false;
+function clearHydraulicTimers(){hydraulicTimers.forEach(clearTimeout);hydraulicTimers=[];}
+function hydValues(){
+ const F1=Number(document.getElementById('hydForce').value),A1=Number(document.getElementById('hydAreaSmall').value),A2=Number(document.getElementById('hydAreaLarge').value),dx1=Number(document.getElementById('hydStroke').value);
+ const F2=F1*A2/A1,area1m2=A1*0.0001,P=F1/area1m2,dx2=dx1*A1/A2,gain=A2/A1;
+ return {F1,A1,A2,dx1,F2,P,dx2,gain};
+}
+function updateHydraulic(){
+ const x=hydValues();
+ document.getElementById('hydForceValue').textContent=pt(x.F1)+' N';document.getElementById('hydAreaSmallValue').textContent=pt(x.A1)+' cm²';
+ document.getElementById('hydAreaLargeValue').textContent=pt(x.A2)+' cm²';document.getElementById('hydStrokeValue').textContent=pt(x.dx1)+' cm';
+ document.getElementById('hydPressure').textContent=pt(x.P)+' Pa';document.getElementById('hydForceOut').textContent=pt(x.F2)+' N';
+ document.getElementById('hydStrokeOut').textContent=pt(x.dx2)+' cm';document.getElementById('hydGain').textContent=pt(x.gain)+' vezes';
+ document.getElementById('hydF1Label').textContent=`F₁ = ${pt(x.F1)} N`;
+ document.getElementById('hydF2Label').textContent=`F₂ = ${pt(x.F2)} N`;
+ document.getElementById('hydSmallPiston').setAttribute('transform','translate(0 0)');document.getElementById('hydLargePiston').setAttribute('transform','translate(0 0)');
+ return x;
+}
+function resetHydraulicDemo(){
+ clearHydraulicTimers();hydraulicRunning=false;hydraulicMini.classList.remove('pressing','lifting');
+ document.getElementById('hydSmallPiston').setAttribute('transform','translate(0 0)');document.getElementById('hydLargePiston').setAttribute('transform','translate(0 0)');
+ pressHydraulic.disabled=false;pressHydraulic.setAttribute('aria-pressed','false');pressHydraulic.textContent='▶ Executar a prensa';
+ pascalStatus.textContent='Ajuste a força e as áreas. Depois, execute a prensa para ver o êmbolo menor descer e o maior subir. Os números mostram o resultado calculado.';
+}
+hydInputs.forEach(input=>input.addEventListener('input',()=>{resetHydraulicDemo();updateHydraulic();}));
 pressHydraulic.addEventListener('click',()=>{
- const pressed=pressHydraulic.getAttribute('aria-pressed')!=='true';
- pressHydraulic.setAttribute('aria-pressed',String(pressed));hydraulicMini.classList.toggle('is-pressed',pressed);
- pressHydraulic.textContent=pressed?'↺ Retornar os êmbolos':'Aplicar força no êmbolo menor';
- pascalStatus.textContent=pressed?'O êmbolo menor desce e o maior sobe: a pressão aplicada ao líquido é transmitida pelo fluido.':'A pressão aplicada ao líquido confinado é transmitida igualmente em todas as direções.';
+ if(hydraulicRunning)return;const x=hydValues();hydraulicRunning=true;pressHydraulic.disabled=true;pressHydraulic.setAttribute('aria-pressed','true');pressHydraulic.textContent='Prensa em execução…';
+ hydraulicMini.classList.remove('pressing','lifting');document.getElementById('hydSmallPiston').setAttribute('transform','translate(0 0)');document.getElementById('hydLargePiston').setAttribute('transform','translate(0 0)');
+ requestAnimationFrame(()=>{hydraulicMini.classList.add('pressing');document.getElementById('hydSmallPiston').setAttribute('transform','translate(0 44)');});
+ pascalStatus.textContent=`ETAPA 1 — A seta vermelha mostra F₁ empurrando o êmbolo menor para BAIXO. O pistão desce visivelmente; a pressão produzida no líquido é ${pt(x.P)} Pa.`;
+ hydraulicTimers.push(setTimeout(()=>{
+  hydraulicMini.classList.add('lifting');document.getElementById('hydLargePiston').setAttribute('transform','translate(0 -18)');
+  pascalStatus.textContent=`ETAPA 2 — A seta azul representa a pressão transmitida pelo líquido. Ela atua no êmbolo maior e o empurra para CIMA; a seta verde mostra F₂ = ${pt(x.F2)} N levantando a carga.`;
+ },1050));
+ hydraulicTimers.push(setTimeout(()=>{
+  pascalStatus.textContent=`ETAPA 3 — Observe a posição final: o êmbolo menor desceu ${pt(x.dx1)} cm e o êmbolo maior subiu ${pt(x.dx2)} cm no modelo ideal. A força foi multiplicada por ${pt(x.gain)}; o êmbolo maior percorre uma distância menor.`;
+  pressHydraulic.disabled=false;pressHydraulic.textContent='↺ Executar novamente';hydraulicRunning=false;
+ },2350));
 });
+resetHydraulic.addEventListener('click',resetHydraulicDemo);
+updateHydraulic();
+
 
 // 3. Troca de calor: modelo ilustrativo de dois corpos iguais, inicialmente a 80 °C e 20 °C.
 const thermalDemo=document.getElementById('thermalDemo');
@@ -457,21 +742,35 @@ const coldTemp=document.getElementById('coldTemp');
 const heatStatus=document.getElementById('heatStatus');
 const runHeat=document.getElementById('runHeat');
 const resetHeat=document.getElementById('resetHeat');
-let heatTimer=null,heatRunning=false;
+const thermalEquality=document.getElementById('thermalEquality');
+const thermalEqualityValues=document.getElementById('thermalEqualityValues');
+let heatTimer=null,heatRunning=false,heatStep=0;
 function resetHeatDemo(){
- if(heatTimer)clearTimeout(heatTimer);heatTimer=null;heatRunning=false;
+ if(heatTimer)clearInterval(heatTimer);heatTimer=null;heatRunning=false;heatStep=0;
  thermalDemo.classList.remove('running','balanced');hotTemp.textContent='80 °C';coldTemp.textContent='20 °C';
+ thermalEquality.hidden=true;thermalEqualityValues.textContent='T₁ = T₂ · 50 °C = 50 °C';
  runHeat.disabled=false;runHeat.textContent='▶ Iniciar troca de calor';
- heatStatus.textContent='O calor passa espontaneamente do corpo de maior temperatura para o de menor temperatura.';
+ heatStatus.textContent='No início, um corpo está a 80 °C e o outro a 20 °C. O calor passa do corpo de maior temperatura para o de menor temperatura.';
 }
 runHeat.addEventListener('click',()=>{
- if(heatRunning)return;heatRunning=true;runHeat.disabled=true;runHeat.textContent='Transferência em andamento…';thermalDemo.classList.add('running');
- heatStatus.textContent='As partículas do modelo representam a agitação térmica. A energia é transferida do corpo mais quente para o mais frio.';
- heatTimer=setTimeout(()=>{
-  thermalDemo.classList.remove('running');thermalDemo.classList.add('balanced');hotTemp.textContent='50 °C';coldTemp.textContent='50 °C';
- heatStatus.textContent='Equilíbrio térmico: os dois corpos atingiram a mesma temperatura. Não há troca líquida de calor entre eles.';
- runHeat.disabled=false;runHeat.textContent='Repetir simulação';heatRunning=false;
- },2600);
+ if(heatRunning)return;heatRunning=true;heatStep=0;runHeat.disabled=true;runHeat.textContent='Transferência em andamento…';thermalEquality.hidden=true;thermalDemo.classList.remove('balanced');thermalDemo.classList.add('running');
+ heatStatus.textContent='Observe os valores: o corpo inicialmente mais quente esfria, enquanto o corpo inicialmente mais frio aquece. As temperaturas se aproximam.';
+ heatTimer=setInterval(()=>{
+  heatStep++;
+  const tHot=80-3*heatStep;
+  const tCold=20+3*heatStep;
+  hotTemp.textContent=`${tHot} °C`;
+  coldTemp.textContent=`${tCold} °C`;
+  heatStatus.textContent=`Troca em andamento: corpo quente = ${tHot} °C; corpo frio = ${tCold} °C. A diferença entre as temperaturas está diminuindo.`;
+  if(heatStep>=10){
+   clearInterval(heatTimer);heatTimer=null;heatRunning=false;
+   thermalDemo.classList.remove('running');thermalDemo.classList.add('balanced');
+   hotTemp.textContent='50 °C';coldTemp.textContent='50 °C';
+   thermalEqualityValues.textContent='T₁ = T₂ · 50 °C = 50 °C';thermalEquality.hidden=false;
+   heatStatus.textContent='Equilíbrio térmico: neste instante, os dois corpos atingiram a mesma temperatura (50 °C). A transferência líquida de calor entre eles cessa.';
+   runHeat.disabled=false;runHeat.textContent='↺ Repetir simulação';
+  }
+ },260);
 });
 resetHeat.addEventListener('click',resetHeatDemo);
 resetHeatDemo();
